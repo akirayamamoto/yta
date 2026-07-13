@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+
+# Stream audio from YouTube videos
+# Usage: yta <youtube-url>
+#
+# Dependencies: brew install mpv yt-dlp
+
+exec mpv --no-video --msg-level=ffmpeg=fatal --ytdl-format='bestaudio/best' "$1"
