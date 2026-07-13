@@ -21,8 +21,7 @@ yta https://www.youtube.com/watch?v=VIDEO_ID
 yta "https://youtu.be/VIDEO_ID"
 ```
 
-Plays audio only (no video), works with regular videos and live streams, and uses the best
-available audio quality via `mpv`'s `yt-dlp` integration.
+Plays audio only (no video), works with regular videos and live streams, and uses the best available audio quality via `mpv`'s `yt-dlp` integration.
 
 ## Dependencies
 
